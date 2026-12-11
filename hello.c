@@ -1,7 +1,7 @@
 #include<stdio.h>
-
 int main(void)
 {
-	printf("Hello, ICT 1202.");
+	printf("Hello, world\n");
+	printf("How are you\n");
 	return 0;
 }
