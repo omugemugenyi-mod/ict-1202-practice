@@ -1,9 +1,7 @@
 #include<stdio.h>
+
 int main(void)
 {
-	printf("Hello, world\n");
-	printf("How are you\n");
-	printf("Great\n");
-	printf("A\tb\nC\\D\n");
+	printf("Hello, ICT 1202!\n");
 	return 0;
 }
